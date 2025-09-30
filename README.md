@@ -1,4 +1,7 @@
-# 🎯 KOL Tracker Documentation
+# 🎯 Pump.Fun - KOL Tracker 
+
+<img width="582" height="289" alt="Screenshot 2025-10-01 at 01 56 07" src="https://github.com/user-attachments/assets/c6457bbf-ec9d-4c21-ad49-eff6eff6a010" />
+
 
 ## 🏗️ Architecture Overview
 
