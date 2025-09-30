@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+python-multipart
+requests
+python-dotenv
+pandas
+numpy
+scikit-learn
+nltk
+web3
